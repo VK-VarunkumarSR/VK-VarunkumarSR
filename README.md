@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/VK-Innovate/VK-Innovate/blob/main/banner.png.jpeg" width="100%" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=2500&color=00F7FF&center=true&vCenter=true&width=900&lines=Embedded+Systems+Developer;ESP32+%7C+STM32+%7C+Raspberry+Pi;PCB+Designer+%7C+EasyEDA;Flutter+%7C+Supabase+Developer;AI+App+%26+IoT+Developer;Building+Futuristic+Technologies"/>
 </p>
 
 <h1 align="center">⚡ VK INNOVATE ⚡</h1>
@@ -8,9 +8,6 @@
 Embedded Systems • PCB Design • AI App Development • IoT • Cyber Security
 </h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=2500&color=00F7FF&center=true&vCenter=true&width=900&lines=Embedded+Systems+Developer;ESP32+%7C+STM32+%7C+Raspberry+Pi;PCB+Designer+%7C+EasyEDA;Flutter+%7C+Supabase+Developer;AI+App+%26+IoT+Developer;Building+Futuristic+Technologies"/>
-</p>
 ---
 
 # 👨‍💻 About Me
@@ -19,16 +16,15 @@ Embedded Systems • PCB Design • AI App Development • IoT • Cyber Securit
 | FIELD | VALUE |
 |---|---|
 | NAME | VARUN KUMAR S R |
-| USERNAME | VK-INNOVATE |
+| USERNAME | VK-VARUNKUMARSR |
 | ROLE | ECE STUDENT |
 | STATUS | BUILDING FUTURISTIC TECHNOLOGIES |
 
-</div>>
+</div>
 
 <br>
 
 <img align="right" alt="engineering" width="320" src="https://media.tenor.com/NOYF3f82b_gAAAAC/engineer-system.gif">
-
 
 ### ⚡ Engineering Domains
 - Embedded Systems
@@ -47,14 +43,14 @@ Embedded Systems • PCB Design • AI App Development • IoT • Cyber Securit
 - C Programming
 - Python
 - Arduino IDE
-- AI based App development 
+- AI based App development
 - Supabase Backend
 
 ---
 
 <br>
 
-<img align="right" alt="hardware" width="320" src="https://github.com/VK-Innovate/VK-Innovate/blob/main/hardware.gif">
+<img align="right" alt="hardware" width="320" src="hardware.gif">
 
 ### ⚡ Hardware Platforms
 - ESP32
@@ -63,7 +59,6 @@ Embedded Systems • PCB Design • AI App Development • IoT • Cyber Securit
 - Sensors & Actuators
 - IoT Hardware Integration
 - Embedded Circuit Design
-
 
 ---
 
@@ -91,7 +86,7 @@ Embedded Systems • PCB Design • AI App Development • IoT • Cyber Securit
 ⚡ SYSTEM INITIALIZED ⚡
 EMBEDDED CORE : ACTIVE
 IOT NETWORK   : CONNECTED
-AI app dev    : AcCTIVE 
+AI APP DEV    : ACTIVE
 ```
 
 </div>
@@ -158,30 +153,28 @@ AI app dev    : AcCTIVE
 
 | Project | Description |
 |---|---|
-| [DSP Gesture Controller](https://github.com/VK-Innovate/dsp-gesture-controller) | Hand gesture based DSP control system |
-| [WiFi Scanner](https://github.com/VK-Innovate/wifi-scanner) | Network and WiFi analysis tool |
-| [QSC App](https://github.com/VK-Innovate/QSC_App) | Quantum Secure Chat application |
-| [Smart Overvoltage Protection](https://github.com/VK-Innovate/Smart-Overvoltage-Protection-System) | Intelligent voltage protection system |
-| [Smart Biometric Multi Lock](https://github.com/VK-Innovate/Smart-Biometric-Multi-Lock-IoT-System) | IoT-based biometric security system |
+| [DSP Gesture Controller](https://github.com/VK-VarunkumarSR/dsp-gesture-controller) | Hand gesture based DSP control system |
+| [WiFi Scanner](https://github.com/VK-VarunkumarSR/wifi-scanner) | Network and WiFi analysis tool |
+| [QSC App](https://github.com/VK-VarunkumarSR/QSC_App) | Quantum Secure Chat application |
+| [Smart Overvoltage Protection](https://github.com/VK-VarunkumarSR/Smart-Overvoltage-Protection-System) | Intelligent voltage protection system |
+| [Smart Biometric Multi Lock](https://github.com/VK-VarunkumarSR/Smart-Biometric-Multi-Lock-IoT-System) | IoT-based biometric security system |
 
 ---
-
 
 # 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=VK-Innovate&theme=tokyonight"/>
+  <img src="https://streak-stats.demolab.com?user=VK-VarunkumarSR&theme=tokyonight"/>
 </p>
 
 ---
-
 
 # 🌐 Connect With Me
 
 <p align="center">
 
-<a href="https://github.com/VK-Innovate">
-<img src="https://img.shields.io/badge/GitHub-VK--Innovate-black?style=for-the-badge&logo=github"/>
+<a href="https://github.com/VK-VarunkumarSR">
+<img src="https://img.shields.io/badge/GitHub-VK--VarunkumarSR-black?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/vk-innovate/">
