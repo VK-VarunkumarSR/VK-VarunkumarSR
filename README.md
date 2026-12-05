@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=2500&color=00F7FF&center=true&vCenter=true&width=900&lines=Embedded+Systems+Developer;ESP32+%7C+STM32+%7C+Raspberry+Pi;PCB+Designer+%7C+EasyEDA;Flutter+%7C+Supabase+Developer;AI+App+%26+IoT+Developer;Building+Futuristic+Technologies"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=2500&color=00F7FF&center=true&vCenter=true&width=900&lines=Embedded+Systems+Developer;ESP32+%7C+Raspberry+Pi+%7C+Pixhawk;PCB+Designer+%7C+EasyEDA;Flutter+%7C+Supabase+Developer;UAV+%26+IoT+Developer;Building+Futuristic+Technologies"/>
 </p>
 
 <h1 align="center">⚡ VK INNOVATE ⚡</h1>
 
 <h3 align="center">
-Embedded Systems • PCB Design • AI App Development • IoT • Cyber Security
+Embedded Systems • PCB Design • UAV Systems • IoT • Cyber Security
 </h3>
 
 ---
@@ -16,7 +16,7 @@ Embedded Systems • PCB Design • AI App Development • IoT • Cyber Securit
 | FIELD | VALUE |
 |---|---|
 | NAME | VARUN KUMAR S R |
-| USERNAME | VK-VARUNKUMARSR |
+| USERNAME | VK-VarunkumarSR |
 | ROLE | ECE STUDENT |
 | STATUS | BUILDING FUTURISTIC TECHNOLOGIES |
 
@@ -30,6 +30,7 @@ Embedded Systems • PCB Design • AI App Development • IoT • Cyber Securit
 - Embedded Systems
 - PCB Design
 - IoT Development
+- UAV and Drone Systems
 - Cyber Security
 - Innovation & Development (I&D)
 
@@ -43,53 +44,37 @@ Embedded Systems • PCB Design • AI App Development • IoT • Cyber Securit
 - C Programming
 - Python
 - Arduino IDE
-- AI based App development
+- AI-based App Development
 - Supabase Backend
 
 ---
 
 <br>
 
-<img align="right" alt="hardware" width="320" src="hardware.gif">
+<img align="right" alt="hardware" width="320" src="https://media.tenor.com/3bTxZ4HdrysAAAAC/powerup-electric.gif">
 
 ### ⚡ Hardware Platforms
 - ESP32
 - STM32
-- Raspberry Pi
+- Raspberry Pi 4B
+- Pixhawk 2.4.8 (ArduCopter)
 - Sensors & Actuators
 - IoT Hardware Integration
 - Embedded Circuit Design
 
 ---
 
-<br>
-
-<img align="right" alt="robotics" width="320" src="https://media.tenor.com/3bTxZ4HdrysAAAAC/powerup-electric.gif">
-
 ### ⚡ Current Focus
+- Autonomous UAV jammer detection and response
 - QSC App Development
 - Smart IoT Systems
 - PCB System Design
 - Embedded Security Systems
-- AI Integrated Embedded Solutions
 
 ---
 
 ### ⚡ Vision
 > Building intelligent electronic systems and futuristic innovation-driven technologies.
-
-<br>
-
-<div align="center">
-
-```ansi
-⚡ SYSTEM INITIALIZED ⚡
-EMBEDDED CORE : ACTIVE
-IOT NETWORK   : CONNECTED
-AI APP DEV    : ACTIVE
-```
-
-</div>
 
 ---
 
@@ -121,6 +106,10 @@ AI APP DEV    : ACTIVE
 <img src="https://img.shields.io/badge/RaspberryPi-Linux-darkgreen?style=for-the-badge&logo=raspberrypi"/>
 </a>
 
+<a href="https://ardupilot.org/copter/">
+<img src="https://img.shields.io/badge/ArduCopter-UAV-lightblue?style=for-the-badge"/>
+</a>
+
 <a href="https://flutter.dev/">
 <img src="https://img.shields.io/badge/Flutter-AppDev-blue?style=for-the-badge&logo=flutter"/>
 </a>
@@ -137,10 +126,6 @@ AI APP DEV    : ACTIVE
 <img src="https://img.shields.io/badge/IoT-Systems-red?style=for-the-badge"/>
 </a>
 
-<a href="https://en.wikipedia.org/wiki/Robotics">
-<img src="https://img.shields.io/badge/Robotics-Automation-purple?style=for-the-badge"/>
-</a>
-
 <a href="https://en.wikipedia.org/wiki/Computer_security">
 <img src="https://img.shields.io/badge/CyberSecurity-Networking-black?style=for-the-badge"/>
 </a>
@@ -149,15 +134,16 @@ AI APP DEV    : ACTIVE
 
 ---
 
-# 🚀 Current Projects
+# 🚀 Projects
 
 | Project | Description |
 |---|---|
-| [DSP Gesture Controller](https://github.com/VK-VarunkumarSR/dsp-gesture-controller) | Hand gesture based DSP control system |
-| [WiFi Scanner](https://github.com/VK-VarunkumarSR/wifi-scanner) | Network and WiFi analysis tool |
-| [QSC App](https://github.com/VK-VarunkumarSR/QSC_App) | Quantum Secure Chat application |
-| [Smart Overvoltage Protection](https://github.com/VK-VarunkumarSR/Smart-Overvoltage-Protection-System) | Intelligent voltage protection system |
-| [Smart Biometric Multi Lock](https://github.com/VK-VarunkumarSR/Smart-Biometric-Multi-Lock-IoT-System) | IoT-based biometric security system |
+| [Intelligent Jammer Signal Detection Using UAVs](https://github.com/VK-VarunkumarSR) | Autonomous drone that detects 2.4 GHz jamming, confirms it with a 433 MHz LoRa beacon, and flies to 1 m and lands on sensor feedback. Three field flights completed. <!-- replace the link with the repo URL once it is public --> |
+| [DSP Gesture Controller](https://github.com/VK-VarunkumarSR/dsp-gesture-controller) | Hand gesture based control using Python, MediaPipe and IIR/FIR filters |
+| QSC App | Post-quantum secure messaging app (React Native, Supabase) |
+| WiFi Scanner | ESP32-based WiFi network scanner and monitor |
+| Smart Overvoltage Protection | Motor protection with MOSFET switching and hysteresis control |
+| Smart Biometric Multi Lock | Fingerprint and PIN multi-lock system on Arduino Mega |
 
 ---
 
@@ -185,15 +171,14 @@ AI APP DEV    : ACTIVE
 
 ---
 
-# ⚡ System Status
+# ⚡ Status
 
 ```diff
-+ Embedded Core       : ONLINE
-+ ESP32 Systems       : ACTIVE
-+ STM32 Development   : RUNNING
-+ IoT Network         : CONNECTED
-+ PCB Design Lab      : OPERATIONAL
-+ Innovation Engine   : READY
++ Embedded Systems   : ACTIVE
++ ESP32 Projects     : BUILT AND TESTED
++ UAV Prototype     : FIELD TESTED (3 flights)
++ PCB Design        : EasyEDA
++ IoT Projects      : ACTIVE
 ```
 
 ---
